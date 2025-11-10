@@ -179,6 +179,18 @@ namespace RPSTest
 		}
 
 
+		TEST_METHOD(InvalidInput4)
+		{
+
+			char player1[] = { "Paper" };
+			char player2[] = { "hello" };
+
+			char* result = checkWinner(player1, player2);
+
+			Assert::AreEqual("Invalid", result);
+
+		}
+
 
 
 
