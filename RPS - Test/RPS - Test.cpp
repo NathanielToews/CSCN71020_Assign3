@@ -109,6 +109,18 @@ namespace RPSTest
 
 		}
 
+		TEST_METHOD(Draw2)
+		{
+
+			char player1[] = { "Scissors" };
+			char player2[] = { "Scissors" };
+
+			char* result = checkWinner(player1, player2);
+
+			Assert::AreEqual("Draw", result);
+
+		}
+
 
 
 	};
