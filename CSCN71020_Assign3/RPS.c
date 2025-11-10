@@ -39,6 +39,10 @@ char* checkWinner(char* player1, char* player2) {
 		}
 
 
+		else
+		{
+			result = "Invalid";
+		}
 	}
 
 	else if (strcmp(player1, "Scissors") == 0) {
