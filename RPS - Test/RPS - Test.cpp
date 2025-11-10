@@ -7,7 +7,7 @@ using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 
 namespace RPSTest
 {
-	TEST_CLASS(RPSTest)
+	TEST_CLASS(Player2Wins)
 	{
 	public:
 		
@@ -44,6 +44,25 @@ namespace RPSTest
 			char* result = checkWinner(player1, player2);
 
 			Assert::AreEqual("Player2", result);
+
+		}
+
+	};
+
+
+	TEST_CLASS(Player1Wins)
+	{
+	public:
+
+		TEST_METHOD(Player1Wins1)
+		{
+
+			char player1[] = { "Rock" };
+			char player2[] = { "Scissors" };
+
+			char* result = checkWinner(player1, player2);
+
+			Assert::AreEqual("Player1", result);
 
 		}
 
