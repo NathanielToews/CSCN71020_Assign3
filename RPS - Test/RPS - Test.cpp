@@ -11,7 +11,7 @@ namespace RPSTest
 	{
 	public:
 		
-		TEST_METHOD(RockVsPaper)
+		TEST_METHOD(Player2Wins)
 		{
 			
 			char player1[] = {"Rock"};
