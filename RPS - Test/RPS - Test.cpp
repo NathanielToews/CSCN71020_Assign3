@@ -11,7 +11,7 @@ namespace RPSTest
 	{
 	public:
 		
-		TEST_METHOD(Player2Wins)
+		TEST_METHOD(Player2Wins1)
 		{
 			
 			char player1[] = {"Rock"};
@@ -22,5 +22,19 @@ namespace RPSTest
 			Assert::AreEqual("Player2", result);
 			
 		}
+
+		TEST_METHOD(Player2Wins2)
+		{
+
+			char player1[] = { "Scissors" };
+			char player2[] = { "Rock" };
+
+			char* result = checkWinner(player1, player2);
+
+			Assert::AreEqual("Player2", result);
+
+		}
+
+
 	};
 }
