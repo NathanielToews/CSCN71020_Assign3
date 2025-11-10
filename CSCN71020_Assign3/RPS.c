@@ -28,10 +28,12 @@ char* checkWinner(char* player1, char* player2) {
 
 	}
 
-	else if (strcmp(player2, "Rock") == 0) {
-		result = "Player2";
-	}
+	else if (strcmp(player1, "Scissors") == 0) {
 
+		if (strcmp(player2, "Rock") == 0) {
+			result = "Player2";
+		}
+	}
 
 	return result;
 }
