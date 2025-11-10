@@ -69,6 +69,10 @@ char* checkWinner(char* player1, char* player2) {
 			result = "Player1";
 		}
 
+
+		else if (strcmp(player2, "Paper") == 0) {
+			result = "Draw";
+		}
 	}
 
 	return result;
