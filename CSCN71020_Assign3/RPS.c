@@ -35,5 +35,7 @@ char* checkWinner(char* player1, char* player2) {
 		}
 	}
 
+
+
 	return result;
 }
