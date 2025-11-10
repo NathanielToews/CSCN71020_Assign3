@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36603.0 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CSCN71020_Assign3", "CSCN71020_Assign3\CSCN71020_Assign3.vcxproj", "{E4655467-3E6C-40AD-B5D9-3032F90FC88A}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "RPS - Test", "RPS - Test\RPS - Test.vcxproj", "{063FFDA9-5D3D-B363-A6A3-810BED600B5F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -21,6 +23,14 @@ Global
 		{E4655467-3E6C-40AD-B5D9-3032F90FC88A}.Release|x64.Build.0 = Release|x64
 		{E4655467-3E6C-40AD-B5D9-3032F90FC88A}.Release|x86.ActiveCfg = Release|Win32
 		{E4655467-3E6C-40AD-B5D9-3032F90FC88A}.Release|x86.Build.0 = Release|Win32
+		{063FFDA9-5D3D-B363-A6A3-810BED600B5F}.Debug|x64.ActiveCfg = Debug|x64
+		{063FFDA9-5D3D-B363-A6A3-810BED600B5F}.Debug|x64.Build.0 = Debug|x64
+		{063FFDA9-5D3D-B363-A6A3-810BED600B5F}.Debug|x86.ActiveCfg = Debug|Win32
+		{063FFDA9-5D3D-B363-A6A3-810BED600B5F}.Debug|x86.Build.0 = Debug|Win32
+		{063FFDA9-5D3D-B363-A6A3-810BED600B5F}.Release|x64.ActiveCfg = Release|x64
+		{063FFDA9-5D3D-B363-A6A3-810BED600B5F}.Release|x64.Build.0 = Release|x64
+		{063FFDA9-5D3D-B363-A6A3-810BED600B5F}.Release|x86.ActiveCfg = Release|Win32
+		{063FFDA9-5D3D-B363-A6A3-810BED600B5F}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
