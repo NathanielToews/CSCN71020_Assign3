@@ -91,4 +91,25 @@ namespace RPSTest
 		}
 
 	};
+
+
+	TEST_CLASS(Draw)
+	{
+	public:
+
+		TEST_METHOD(Draw1)
+		{
+
+			char player1[] = { "Rock" };
+			char player2[] = { "Rock" };
+
+			char* result = checkWinner(player1, player2);
+
+			Assert::AreEqual("Draw", result);
+
+		}
+
+
+
+	};
 }
