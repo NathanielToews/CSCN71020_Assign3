@@ -77,5 +77,18 @@ namespace RPSTest
 			Assert::AreEqual("Player1", result);
 
 		}
+
+		TEST_METHOD(Player1Wins3)
+		{
+
+			char player1[] = { "Paper" };
+			char player2[] = { "Rock" };
+
+			char* result = checkWinner(player1, player2);
+
+			Assert::AreEqual("Player1", result);
+
+		}
+
 	};
 }
