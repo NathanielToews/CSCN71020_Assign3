@@ -14,10 +14,10 @@ namespace RPSTest
 		TEST_METHOD(RockVsPaper)
 		{
 			
-			char arr1[] = {"Rock"};
-			char arr2[] = {"Paper"};
+			char player1[] = {"Rock"};
+			char player2[] = {"Paper"};
 			
-			char* result =  checkWinner(arr1, arr2);
+			char* result =  checkWinner(player1, player2);
 
 			Assert::AreEqual("Player2", result);
 			

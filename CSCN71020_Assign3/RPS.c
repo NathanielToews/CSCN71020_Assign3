@@ -1,4 +1,6 @@
 #include<stdio.h>
+#include<string.h>
+
 #include "RPS.h"
 
 
@@ -13,10 +15,15 @@ int main() {
 
 
 
-char* checkWinner(char* arr1, char* arr2) {
+char* checkWinner(char* player1, char* player2) {
 
 
+	char* result = "";
+
+	if (strcmp(player2, "Paper") == 0) {
+		result = "Player2";
+	}
 
 
-	return "h";
+	return result;
 }
