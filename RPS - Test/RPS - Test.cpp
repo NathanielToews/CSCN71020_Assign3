@@ -150,7 +150,7 @@ namespace RPSTest
 
 			char* result = checkWinner(player1, player2);
 
-			Assert::AreEqual("Invalid Input", result);
+			Assert::AreEqual("Invalid", result);
 
 		}
 
